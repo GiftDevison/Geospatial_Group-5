@@ -1,0 +1,8 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    
+    "python.analysis.extraPaths": [
+        "C:/Program Files/QGIS 3.44.15/apps/qgis-ltr/python",
+        "C:/Program Files/QGIS 3.44.15/apps/qgis-ltr/python/plugins"
+    ]
+}
